@@ -1,0 +1,24 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.income {
+  background: var(--positive-soft);
+  color: var(--positive);
+}
+
+.expense {
+  background: var(--negative-soft);
+  color: var(--negative);
+}
+
+.neutral {
+  background: var(--bg-muted);
+  color: var(--text-muted);
+}

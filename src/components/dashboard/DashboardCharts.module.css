@@ -1,0 +1,72 @@
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-5);
+}
+
+@media (min-width: 960px) {
+  .grid {
+    grid-template-columns: 1.2fr 1fr;
+  }
+}
+
+.chartCard {
+  animation: fadeUp 0.6s ease both;
+}
+
+.enterDelay {
+  animation-delay: 120ms;
+}
+
+.h2 {
+  margin: 0 0 var(--space-2);
+  font-size: 1.125rem;
+  font-weight: 700;
+}
+
+.desc {
+  margin: 0 0 var(--space-4);
+  font-size: 0.875rem;
+  color: var(--text-muted);
+}
+
+.chartWrap {
+  width: 100%;
+  min-height: 280px;
+}
+
+.empty {
+  margin: 0;
+  padding: var(--space-6);
+  text-align: center;
+  color: var(--text-muted);
+}
+
+.legend {
+  list-style: none;
+  margin: var(--space-4) 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.legendItem {
+  display: grid;
+  grid-template-columns: 10px 1fr auto;
+  align-items: center;
+  gap: var(--space-3);
+  font-size: 0.8125rem;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.legendVal {
+  font-family: var(--font-mono);
+  font-weight: 500;
+  color: var(--text-muted);
+}

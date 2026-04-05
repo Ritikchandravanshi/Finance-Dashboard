@@ -1,0 +1,104 @@
+.wrap {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.header {
+  max-width: 640px;
+}
+
+.h1 {
+  margin: 0 0 var(--space-2);
+  font-size: 1.75rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.lead {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.9375rem;
+}
+
+.lead strong {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.emptyBanner {
+  border-style: dashed;
+  animation: fadeUp 0.45s ease both;
+}
+
+.emptyTitle {
+  margin: 0 0 var(--space-2);
+  font-weight: 700;
+}
+
+.emptyText {
+  margin: 0;
+  font-size: 0.9375rem;
+  color: var(--text-muted);
+}
+
+.emptyText strong {
+  color: var(--text);
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-4);
+}
+
+@media (min-width: 720px) {
+  .cards {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.chartsFallback {
+  background: var(--bg-elevated);
+  border: 1px dashed var(--border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-6);
+  min-height: 280px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-4);
+  animation: fadeIn 0.35s ease both;
+}
+
+.chartsFallbackLabel {
+  margin: 0;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.chartsFallbackBars {
+  display: flex;
+  gap: var(--space-4);
+  width: 100%;
+  max-width: 360px;
+}
+
+.chartsFallbackBar {
+  flex: 1;
+  height: 120px;
+  border-radius: var(--radius-md);
+  background: linear-gradient(
+    180deg,
+    var(--accent-soft) 0%,
+    var(--bg-muted) 100%
+  );
+  background-size: 100% 200%;
+  animation: shimmer 1.2s ease-in-out infinite;
+}
+
+.chartsFallbackBar:nth-child(2) {
+  animation-delay: 0.15s;
+}
